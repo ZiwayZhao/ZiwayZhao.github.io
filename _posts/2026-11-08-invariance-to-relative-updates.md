@@ -16,6 +16,8 @@ series_order: 1
 reading_minutes: 9
 ---
 
+[English version]({{ '/blog/2026/invariance-to-relative-updates-en/' | relative_url }})
+
 <!-- article-source:start -->
 同一个函数可以有两种参数化写法：一种直接用参数 $$w$$，另一种存 $$\hat w  = cw$$，并在前向中除回 $$c$$。只要参数对应，它们就 functionally equivalent：
 

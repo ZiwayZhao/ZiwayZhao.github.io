@@ -16,6 +16,8 @@ series_order: 2
 reading_minutes: 19
 ---
 
+[English version]({{ '/blog/2026/relative-updates-and-hypersphere-en/' | relative_url }})
+
 <!-- article-source:start -->
 Recap：A 块存成十倍，B 块存成两倍，普通 SGD 就需要分别补偿两块的学习率。我们希望让更新规则自己处理这些倍数，于是提出参数缩放协变性，再加入损失缩放不变性，得到了一种相对更新：
 
