@@ -52,8 +52,8 @@ latest_posts:
 
 <div class="intro">
 <p><strong>When does a good score hide a failure?</strong> I study how we evaluate language models. A model can identify who a rule applies to and still endorse its misuse. After fine-tuning, a change in answer format can look like forgotten knowledge.</p>
-<p>For my bachelor's thesis at <strong>MPI-IS and ELLIS Institute Tübingen</strong>, I work with Shiwei Liu and Weiyang Liu. I compare LoRA and orthogonal fine-tuning at matched task gains and test how much apparent forgetting depends on the way we ask a question.</p>
-<p>Previously, I visited the <a href="http://ai.ruc.edu.cn/english/index.htm">Gaoling School of Artificial Intelligence at Renmin University of China</a>, where I worked with <a href="https://scholar.google.com/citations?user=j05wwXcAAAAJ&amp;hl=en">Yanbiao Ma</a> and <a href="https://jarviswang94.github.io/">Wenxuan Wang</a>.</p>
+<p>For my bachelor's thesis at <strong>MPI-IS and ELLIS Institute Tübingen</strong>, I work with <a href="https://shiweiliuiiiiiii.github.io/">Dr. Shiwei Liu</a> and <a href="https://wyliu.com/">Dr. Weiyang Liu</a>. I compare LoRA and orthogonal fine-tuning at matched task gains and test how much apparent forgetting depends on the way we ask a question.</p>
+<p>From August 2025 to August 2026, I was a visiting research assistant at the <a href="http://ai.ruc.edu.cn/english/index.htm">Gaoling School of Artificial Intelligence at Renmin University of China</a>, where I worked with <a href="https://scholar.google.com/citations?user=j05wwXcAAAAJ&amp;hl=en">Yanbiao Ma</a> and <a href="https://jarviswang94.github.io/">Wenxuan Wang</a>.</p>
 <p>I'm applying for Fall 2027 PhD programs and welcome research collaborations.</p>
 <div class="contact-links"><a href="mailto:ziwei.zhao@tum.de">Email</a><a href="https://scholar.google.com/citations?user=GjoPAQgAAAAJ&amp;hl=en">Google Scholar</a><a href="https://github.com/ZiwayZhao">GitHub</a><a href="/cv/">CV</a><a href="/blog/">Research notes</a></div>
 </div>
