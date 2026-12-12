@@ -13,8 +13,9 @@ nav_order: 6
     Technical lead of <a href="/projects/2_project/">HeartBridge</a>, a home-video analysis prototype for families of children with autism.
   </li>
   <li style="margin-top: 0.8rem;">
-    <strong>Global UGRAD Scholarship</strong>, U.S. Department of State, Bureau of Educational and Cultural Affairs, 2024.
-    &nbsp;<a href="{{ '/assets/pdf/UGRAD_Scholarship_2024.pdf' | relative_url }}" target="_blank" rel="noopener noreferrer">[Certificate&nbsp;PDF]</a>
+    <strong>Global UGRAD Scholarship</strong>, U.S. Department of State, 2024.<br>
+    Selected as one of only four students from mainland China for a fully funded U.S. government scholarship.
+    &nbsp;<a href="{{ '/assets/pdf/UGRAD_Scholarship_2024.pdf' | relative_url }}" target="_blank" rel="noopener noreferrer">[Award&nbsp;Letter]</a>
   </li>
   <li style="margin-top: 0.8rem;">
     <strong>First Prize — “Hailiang Cup” National Geoscience Olympic Competition</strong> (for Secondary School Students), 2021–2022.
