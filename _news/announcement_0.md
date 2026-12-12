@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-**ScopeBench** was accepted to **EMNLP 2026 (Main Conference)** — a cultural-norm-scope safety benchmark for LLMs. 🎉
+**ScopeBench** was accepted to **EMNLP 2026 (Main Conference)**.

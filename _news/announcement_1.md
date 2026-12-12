@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Our paper **MessToClean** was accepted to **ACL 2026 (Main Conference)**. 🎉
+Our paper **MessToClean** was accepted to **ACL 2026 (Main Conference)**.

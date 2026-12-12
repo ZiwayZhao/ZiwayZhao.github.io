@@ -15,7 +15,7 @@ selected_papers: false
 social: true
 announcements:
   enabled: true
-  scrollable: true
+  scrollable: false
   limit: 5
 latest_posts:
   enabled: false
@@ -47,6 +47,17 @@ latest_posts:
     .post .profile.float-right { float: right !important; width: 25% !important; margin: 0 0 .6rem 1rem !important; }
     .profile .more-info { display: none; }
     .feature { grid-template-columns: 1fr; gap: .5rem; }
+  }
+  .post article > h2 a[href="/news/"] { text-transform: capitalize; }
+  .post .news table { width:100%; table-layout:fixed; }
+  .post .news tr { border-top: 1px solid var(--global-divider-color); }
+  .post .news th, .post .news td { padding: 1.1rem 0; line-height:1.6; vertical-align:top; }
+  .post .news th { width:calc(29% + 1rem) !important; color:var(--ink-warm); font: .85rem/1.9 monospace; }
+  .post .news a { color:var(--ink-accent); font-weight:500; }
+  @media(max-width: 760px) {
+    .post .news tr, .post .news th, .post .news td { display:block; width:100% !important; }
+    .post .news th { padding:.85rem 0 0; }
+    .post .news td { padding:.25rem 0 .85rem; }
   }
 </style>
 

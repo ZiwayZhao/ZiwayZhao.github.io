@@ -28,46 +28,62 @@
     <script defer src="{{ '/assets/research/reading.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>
   </head>
   <body>
-    <a class="skip-link" href="#main-content">跳到正文</a>
+    <a class="skip-link" href="#main-content">
+      {%- if page.lang == 'en' %}Skip to content{% else %}跳到正文{% endif -%}
+    </a>
     <header class="site-header">
       <a class="site-name" href="{{ '/' | relative_url }}">
         {{- site.first_name }}
         {{ site.last_name -}}
       </a>
-      <nav class="site-nav" aria-label="网站导航">
-        <a href="{{ '/' | relative_url }}">主页</a>
-        <a href="{{ '/blog/' | relative_url }}" aria-current="{% if page.research_index %}page{% else %}false{% endif %}">博客</a>
+      <nav class="site-nav" aria-label="{% if page.lang == 'en' %}Site navigation{% else %}网站导航{% endif %}">
+        <a href="{{ '/' | relative_url }}">
+          {%- if page.lang == 'en' %}Home{% else %}主页{% endif -%}
+        </a>
+        <a href="{{ '/blog/' | relative_url }}" aria-current="{% if page.research_index %}page{% else %}false{% endif %}">
+          {%- if page.lang == 'en' %}Notes{% else %}博客{% endif -%}
+        </a>
       </nav>
     </header>
     {% if page.research_index %}
       <main id="main-content" class="notes-index">
         <header class="index-header">
-          <p class="eyebrow">RESEARCH NOTES</p>
-          <h1>研究笔记</h1>
-          <p class="index-description">关于优化、学习与模型训练的推导和思考。</p>
+          <p class="eyebrow">OPTIMIZATION</p>
+          <h1>Research notes</h1>
+          <p class="index-description">{{ page.description }}</p>
         </header>
         {{ content }}
       </main>
     {% else %}
       {% capture article_toc %}{% toc %}{% endcapture %}
       <div class="reading-layout">
-        <aside class="article-toc" aria-label="文章目录">
+        <aside class="article-toc" aria-label="{% if page.lang == 'en' %}Table of contents{% else %}文章目录{% endif %}">
           <div class="toc-sticky">
-            <a class="back-link" href="{{ '/blog/' | relative_url }}">← 全部文章</a>
-            <p class="toc-label">目录</p>
+            <a class="back-link" href="{{ '/blog/' | relative_url }}"
+              >← {% if page.lang == 'en' %}All notes{% else %}全部文章{% endif -%}
+            </a>
+            <p class="toc-label">
+              {% if page.lang == 'en' %}Contents{% else %}目录{% endif %}
+            </p>
             <nav class="toc-nav">{{ article_toc }}</nav>
           </div>
         </aside>
         <main id="main-content" class="article-main">
           <header class="article-header">
             <p class="eyebrow">
-              相对更新系列 <span class="series-number">blog{{ page.series_order }}</span>
+              {% if page.lang == 'en' %}Relative updates{% else %}相对更新系列{% endif %}
+              <span class="series-number">0{{ page.series_order }}</span>
             </p>
             <h1>{{ page.title }}</h1>
             <p class="article-description">{{ page.description }}</p>
             <div class="article-meta">
               <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: '%Y.%m.%d' }}</time>
-              <span aria-hidden="true">·</span><span>{{ page.reading_minutes }} 分钟阅读</span> <span aria-hidden="true">·</span
+              <span aria-hidden="true">·</span
+              ><span>
+                {{- page.reading_minutes }}
+                {% if page.lang == 'en' %}min read{% else %}分钟阅读{% endif -%}
+              </span>
+              <span aria-hidden="true">·</span
               ><span>
                 {{- site.first_name }}
                 {{ site.last_name -}}
@@ -75,19 +91,21 @@
             </div>
           </header>
           <details class="mobile-toc">
-            <summary>文章目录</summary>
-            <nav class="toc-nav" aria-label="文章目录">{{ article_toc }}</nav>
+            <summary>
+              {% if page.lang == 'en' %}Table of contents{% else %}文章目录{% endif %}
+            </summary>
+            <nav class="toc-nav" aria-label="{% if page.lang == 'en' %}Table of contents{% else %}文章目录{% endif %}">{{ article_toc }}</nav>
           </details>
           <article id="article-content" class="prose">{{ content }}</article>
-          <nav class="series-next" aria-label="系列文章">
-            {% assign series_posts = site.posts | where: 'series', 'relative-updates' | sort: 'series_order' %}
+          <nav class="series-next" aria-label="{% if page.lang == 'en' %}More in this series{% else %}系列文章{% endif %}">
+            {% assign series_posts = site.posts | where: 'series', page.series | sort: 'series_order' %}
             {% for post in series_posts %}
               {% unless post.url == page.url %}
                 <p class="eyebrow">
                   {% if post.series_order > page.series_order -%}
-                    继续阅读 · blog{{ post.series_order -}}
+                    {% if page.lang == 'en' %}Next{% else %}继续阅读{% endif %} · 0{{ post.series_order -}}
                   {%- else -%}
-                    回到前篇 · blog{{ post.series_order -}}
+                    {% if page.lang == 'en' %}Previous{% else %}回到前篇{% endif %} · 0{{ post.series_order -}}
                   {%- endif %}
                 </p>
                 <a href="{{ post.url | relative_url }}">
