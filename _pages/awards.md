@@ -9,8 +9,8 @@ nav_order: 6
 
 <ul>
   <li>
-    <strong>Global 3rd Place — Baidu ERNIE Open-Source Hackathon</strong>, Dec 2025.<br>
-    Tech Lead of <em>HeartBridge</em>, a multimodal LLM system for autism care.
+    <strong>Third Prize · Baidu ERNIE Open-Source Hackathon</strong>, Dec 2025.<br>
+    Technical lead of <a href="/projects/2_project/">HeartBridge</a>, a home-video analysis prototype for families of children with autism.
   </li>
   <li style="margin-top: 0.8rem;">
     <strong>Global UGRAD Scholarship</strong>, U.S. Department of State, Bureau of Educational and Cultural Affairs, 2024.

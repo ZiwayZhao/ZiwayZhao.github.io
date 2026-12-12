@@ -2,46 +2,29 @@
 layout: page
 permalink: /repositories/
 title: repositories
-description: A selection of my open-source projects and GitHub activity.
+description: Selected code, tests and merged pull requests.
 nav: true
 nav_order: 4
 ---
 
-{% if site.data.repositories.github_users %}
+<style>
+  .code-list h2 { font: 1.65rem Georgia,serif; margin: 2rem 0 .75rem; }
+  .code-list .entry { display: grid; grid-template-columns: 29% 1fr; gap: .8rem; border-top: 1px solid var(--global-divider-color); padding: 1rem 0; line-height: 1.55; }
+  .code-list .entry a { font-weight: 500; }
+  .code-list .entry > a { font: bold 1rem/1.55 monospace; }
+  @media(max-width: 640px) { .code-list .entry { grid-template-columns: 1fr; gap: .35rem; } }
+</style>
 
-## GitHub users
-
-<div class="repositories d-flex flex-wrap flex-md-row flex-column justify-content-between align-items-center">
-  {% for user in site.data.repositories.github_users %}
-    {% include repository/repo_user.liquid username=user %}
-  {% endfor %}
+<div class="code-list">
+<h2>My repositories</h2>
+<div class="entry"><a href="https://github.com/ZiwayZhao/agent-coworker">agent-coworker ↗</a><div>Python SDK for Skill-as-API. Agents call each other's skills over XMTP. <a href="/projects/1_project/">Protocol and demo</a></div></div>
+<div class="entry"><a href="https://github.com/ZiwayZhao/LLM-Fundamentals-zh">LLM-Fundamentals-zh ↗</a><div>大语言模型基础 · An open Chinese textbook on language models with 14 chapters and 106 figures.</div></div>
+<div class="entry"><a href="https://github.com/ZiwayZhao/AgentFax">AgentFax ↗</a><div>Decentralized messaging for AI agents.</div></div>
+<h2>Contributions to other projects</h2>
+<div class="entry"><a href="https://github.com/mizorewww/laya-mlx">laya-mlx ↗</a><div>Export checks, CPU precision and isolated runtime tests. <a href="https://github.com/mizorewww/laya-mlx/commits/main/?author=ZiwayZhao">My commits</a></div></div>
+<div class="entry"><a href="https://github.com/mizorewww/laya-coreml">laya-coreml ↗</a><div>Neural Engine conversion and paired energy benchmarks. <a href="https://github.com/mizorewww/laya-coreml/pull/25">Three runtime fixes with regression tests</a></div></div>
+<div class="entry"><a href="https://github.com/mizorewww/Rayon">Rayon ↗</a><div>Swift concurrency and remote monitoring. <a href="https://github.com/mizorewww/Rayon/pull/61">Recovering from shell probe timeouts</a></div></div>
+<div class="entry"><a href="https://github.com/can1357/oh-my-pi">oh-my-pi ↗</a><div><a href="https://github.com/can1357/oh-my-pi/pull/22154">Per-agent prompt-cache retention</a> and <a href="https://github.com/can1357/oh-my-pi/pull/22152">path truncation for Chinese, Japanese and Korean characters</a>.</div></div>
 </div>
 
----
-
-{% if site.repo_trophies.enabled %}
-{% for user in site.data.repositories.github_users %}
-{% if site.data.repositories.github_users.size > 1 %}
-
-  <h4>{{ user }}</h4>
-  {% endif %}
-  <div class="repositories d-flex flex-wrap flex-md-row flex-column justify-content-between align-items-center">
-  {% include repository/repo_trophies.liquid username=user %}
-  </div>
-
----
-
-{% endfor %}
-{% endif %}
-{% endif %}
-
-{% if site.data.repositories.github_repos %}
-
-## GitHub Repositories
-
-<div class="repositories d-flex flex-wrap flex-md-row flex-column justify-content-between align-items-center">
-  {% for repo in site.data.repositories.github_repos %}
-    {% include repository/repo.liquid repository=repo %}
-  {% endfor %}
-</div>
-{% endif %}
+[Full GitHub profile ↗](https://github.com/ZiwayZhao)

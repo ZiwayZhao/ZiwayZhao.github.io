@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-**HeartBridge** won **Global 3rd Place** at the Baidu ERNIE Open-Source Hackathon, where I served as Tech Lead.
+[HeartBridge](/projects/2_project/) won **third prize** at the Baidu ERNIE Open-Source Hackathon, where I served as Tech Lead.

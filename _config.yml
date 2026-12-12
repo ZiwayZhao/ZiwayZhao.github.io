@@ -6,11 +6,11 @@ title: blank # the website title (if blank, full name will be used instead)
 first_name: Ziwei
 last_name: Zhao
 contact_note: >
-  Feel free to reach out via email — it is the best way to contact me.
+  Email is the best way to reach me.
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
-  Ziwei Zhao — B.Sc. student at the Technical University of Munich, working on Trustworthy AI, Multimodal &amp; Agentic Systems, and AI for Science.
+  Ziwei Zhao studies reliable machine learning at TU Munich, with a focus on model evaluation, forgetting after fine-tuning, and agent safety.
 footer_text: >
-  &copy; Ziwei Zhao. Built with <a href="https://github.com/alshedivat/al-folio">al-folio</a> on <a href="https://pages.github.com/" target="_blank">GitHub Pages</a>.
+  Built with <a href="https://github.com/alshedivat/al-folio">al-folio</a> on <a href="https://pages.github.com/" target="_blank">GitHub Pages</a>.
 keywords: Ziwei Zhao, trustworthy AI, calibration, long-tailed learning, federated learning, LLM safety, agentic AI, causal, PhD
 lang: en # the language of your site (for example: en, fr, cn, ru, etc.)
 icon: favicon.svg # jasmine mark (assets/img/favicon.svg)
