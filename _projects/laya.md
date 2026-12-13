@@ -2,7 +2,7 @@
 layout: page
 title: Laya
 permalink: /projects/laya/
-description: Open-source contributor · MLX and Core ML on Apple silicon
+description: Core Contributor · MLX and Core ML on Apple silicon
 summary: Tracing numerical differences and testing model behavior across MLX and Core ML.
 importance: 3
 category: engineering
@@ -18,8 +18,8 @@ I added checks for exported tensors and staged diagnostics to narrow down where 
 
 ### Core ML · keeping the backends consistent
 
-I worked on graph conversion for the Apple Neural Engine, reuse of compiled models, and paired benchmarks for speed and energy use.
+I adapted computation graphs for the Apple Neural Engine, enabled concurrent inference instances to share a compiled Core ML model, and compared speed and energy use in paired runs.
 
-I also ported three fixes from MLX covering token windows, embedding caches, and routing hints. Before the patch, 13 of the 21 new regression cases failed. Afterward, all 21 passed. These tests check runtime behavior.
+I also ported three fixes from MLX covering token windows, embedding caches, and routing hints.
 
 [Regression tests and patch](https://github.com/mizorewww/laya-coreml/pull/25) · [My Core ML changes](https://github.com/mizorewww/laya-coreml/commits/main/?author=ZiwayZhao)

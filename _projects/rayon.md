@@ -2,7 +2,7 @@
 layout: page
 title: Rayon
 permalink: /projects/rayon/
-description: Open-source contributor · Swift and remote monitoring
+description: Core Contributor · Swift and remote monitoring
 summary: Making shell probes recover from timeouts and cutting remote calls from nine to two per refresh.
 importance: 4
 category: engineering
